@@ -19,12 +19,12 @@
 | [kling-api](https://github.com/useapi/kling-api) | Kling: Kling 4.5 Preview, 4.0 and Omni video, videos up to 2 minutes, Kling Image 4.0, talking avatars, motion control, lip-sync |
 | [pixverse-api](https://github.com/useapi/pixverse-api) | PixVerse: PixVerse V7 and V6, Seedance 2.6, Kling 4.5 Preview and Veo 3.1 video, Midjourney V8.2, Nano Banana 3 and GPT Image 2.6 images, music videos |
 | [mureka-api](https://github.com/useapi/mureka-api) | Mureka: V9.5 songs from lyrics or a description, in your own voice, with remixes, stems and sheet music |
-| [flowmusic-api](https://github.com/useapi/flowmusic-api) | Google Flow Music: full songs with Lyria 4 (the default), Lyria 3.5 and Lyria 3 Pro, covers, remixes and stems |
+| [flowmusic-api](https://github.com/useapi/flowmusic-api) | Google Flow Music: full songs with Lyria 4 (the default) and Lyria 3.5, covers, remixes, a vocal remover, 18 audio effects and stems |
 | [minimax-api](https://github.com/useapi/minimax-api) | MiniMax (Hailuo): Hailuo 3.0 video, Speech-2.8 text-to-speech and Music-3.0 songs |
 | [runway-api](https://github.com/useapi/runway-api) | Runway: Seedance 2.6, Kling 4.5 and 4.0, Gen-4.5 and Veo 3.1 video, video edits with Aleph 2.0, Nano Banana 3 and GPT Image 2.6 images, Act-Two, lip sync, 4K upscale |
 | [acemusic-api](https://github.com/useapi/acemusic-api) | ACE Music: songs with ACE Music v1, v1.1 Preview and the free ACE-Step v1.5 XL; covers, mashups, stems, MIDI and MusicXML. Node.js and Python |
 | [notebooklm-api](https://github.com/useapi/notebooklm-api) | NotebookLM (Gemini Notebook): web pages, PDFs and YouTube videos into podcasts and video overviews. Colab notebook, n8n workflows, an agent skill |
-| [tempolor-api](https://github.com/useapi/tempolor-api) | TemPolor: v4.9 songs with vocals in an artist's or your cloned voice, i4 instrumentals, voice cloning and stems. Node.js, an MCP server, Claude Code and Gemini CLI plugins |
+| [tempolor-api](https://github.com/useapi/tempolor-api) | TemPolor: v4.9 songs with vocals in an artist's voice or built on your MIDI file, i4 instrumentals in the key and tempo you set, and stems. Node.js, an MCP server, Claude Code and Gemini CLI plugins |
 
 Comparisons: [seedance-2-api](https://github.com/useapi/seedance-2-api) (one Seedance 2.0 job through four services, with a price dataset), [sora-2-alternatives](https://github.com/useapi/sora-2-alternatives), [ai-music-comparison](https://github.com/useapi/ai-music-comparison).
 
