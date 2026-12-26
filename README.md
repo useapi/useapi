@@ -2,6 +2,8 @@
 
 [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=profile) is a third-party API for AI generation services that have no public API, or whose API costs far more than the website. You connect your own accounts, and one flat subscription covers every API below. There is no per-generation charge from us.
 
+**New in December 2026:** the [AI Service Catalog](https://useapi.net/docs/ai-service-catalog?utm_source=github.com&utm_medium=referral&utm_campaign=profile) lists every AI model you can run through useapi.net with its inputs, limits and prices, as JSON for your code. It also tells you what a request costs before you send it. It is free and needs no API token.
+
 #### MCP servers
 
 14 hosted MCP servers for the Claude app, ChatGPT, Claude Code, Cursor, VS Code and other AI assistants, on your own accounts with your useapi.net API token, nothing to install: Google Flow (agent chat), Muse, HappyWan, Dreamina, Google Vids, Kling, PixVerse, Mureka, Flow Music, MiniMax, Runway, ACE Music, Gemini Notebook (NotebookLM) and TemPolor. All are listed in the official MCP Registry under `net.useapi`. [The full list](https://useapi.net/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=profile).
