@@ -20,7 +20,7 @@
 | [google-vids-api](https://github.com/useapi/google-vids-api) | Google Vids: Gemini Omni 1.2 Flash video with voiced AI avatars, extend, 1080p upscale; no captcha. Node.js, Python, an agent skill, an n8n template |
 | [kling-api](https://github.com/useapi/kling-api) | Kling: Kling 4.5 Preview, 4.0 and Omni video, videos up to 2 minutes, Kling Image 4.0, talking avatars, motion control, lip-sync |
 | [pixverse-api](https://github.com/useapi/pixverse-api) | PixVerse: PixVerse V7 and V6, Seedance 2.6, Kling 4.5 Preview and Veo 3.1 video, Muse Image 2, Midjourney V8.2, Nano Banana 3 and GPT Image 2.6 images, music videos |
-| [mureka-api](https://github.com/useapi/mureka-api) | Mureka: V9.5 songs from lyrics or a description, in your own voice, with remixes, stems and sheet music |
+| [mureka-api](https://github.com/useapi/mureka-api) | Mureka: V9.6 songs from lyrics or a description, in your own voice, with remixes, stems and sheet music |
 | [flowmusic-api](https://github.com/useapi/flowmusic-api) | Google Flow Music: full songs with Lyria 4 (the default) and Lyria 3.5, covers, remixes, a vocal remover, 18 audio effects and stems |
 | [minimax-api](https://github.com/useapi/minimax-api) | MiniMax (Hailuo): Hailuo 3.0 video, Speech-2.8 text-to-speech and Music-3.0 songs |
 | [runway-api](https://github.com/useapi/runway-api) | Runway: Seedance 2.6, Kling 4.5 and 4.0, Gen-4.5 and Veo 3.1 video, video edits with Aleph 2.0, Nano Banana 3 and GPT Image 2.6 images, Act-Two, lip sync, 4K upscale |
