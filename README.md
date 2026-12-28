@@ -6,7 +6,7 @@
 
 #### MCP servers
 
-14 hosted MCP servers for the Claude app, ChatGPT, Claude Code, Cursor, VS Code and other AI assistants, on your own accounts with your useapi.net API token, nothing to install: Google Flow (agent chat), Muse, HappyWan, Dreamina, Google Vids, Kling, PixVerse, Mureka, Flow Music, MiniMax, Runway, ACE Music, Gemini Notebook (NotebookLM) and TemPolor. All are listed in the official MCP Registry under `net.useapi`. [The full list](https://useapi.net/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=profile).
+14 hosted MCP servers for the Claude app, ChatGPT, Claude Code, Cursor, VS Code and other AI assistants, on your own accounts with your useapi.net API token, nothing to install: Google Flow, Muse, HappyWan, Dreamina, Google Vids, Kling, PixVerse, Mureka, Flow Music, MiniMax, Runway, ACE Music, Gemini Notebook (NotebookLM) and TemPolor. All are listed in the official MCP Registry under `net.useapi`. [The full list](https://useapi.net/mcp?utm_source=github.com&utm_medium=referral&utm_campaign=profile).
 
 #### Example code
 
